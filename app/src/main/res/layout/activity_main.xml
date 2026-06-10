@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="室內矩形軌跡追蹤 (控制實習)"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/canvasView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#EAEAEA"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvAngle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="角度: 0.00°"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvCoordinates"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="座標: X=0.00, Y=0.00"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvDistance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="總行走距離: 0.00 m"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvClosureError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="閉合誤差(長度): -- \n閉合誤差(角度): --"
+            android:textColor="#D32F2F"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnAction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="開始走矩形"
+            android:backgroundTint="#4A3B7A"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+</ScrollView>
